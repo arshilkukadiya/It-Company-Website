@@ -1,0 +1,52 @@
+{
+    "apps": [
+        {
+            "email": "123@gamil.com",
+            "jobTitle": "Web Developer",
+            "Date": "June 04,2025",
+            "fullName": "Prakash Parmar",
+            "phone":1234567890,
+            "city":"",
+            "state":"",
+            "country":"",
+            "experience":"",
+            "ApplyFor":"Job"
+        },
+        {
+            "email": "123@gamil.com",
+            "jobTitle": "Data Engineer",
+            "Date": "June 04,2025",
+            "fullName": "Brijesh Patel",
+            "phone":1234567890,
+            "city":"",
+            "state":"",
+            "country":"",
+            "experience":"",
+            "ApplyFor":"Job"
+        },
+        {
+            "email": "123@gamil.com",
+            "jobTitle": "Sales Manager",
+            "Date": "June 04,2025",
+            "fullName": "Janki Patel",
+            "phone":1234567890,
+            "city":"",
+            "state":"",
+            "country":"",
+            "experience":"",
+            "ApplyFor":"Job"
+        },
+        {
+            "email": "123@gamil.com",
+            "jobTitle": "App Developer",
+            "Date": "June 04,2025",
+            "fullName": "Dev Ganghi",
+            "phone":1234567890,
+            "city":"",
+            "state":"",
+            "country":"",
+            "experience":"",
+            "ApplyFor":"Job"
+        }
+    ]
+}

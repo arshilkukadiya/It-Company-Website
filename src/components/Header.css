@@ -1,0 +1,632 @@
+/* ------------------------ */
+/* 🌙 THEME TOGGLE STYLES */
+/* ------------------------ */
+
+/* 🌙 Theme Toggle Button */
+/* .theme-toggle {
+  background: none;
+  border: 2px solid var(--accent-color);
+  padding: 6px 12px;
+  color: var(--text-color);
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.theme-toggle:hover {
+  background: var(--accent-color);
+  color: white;
+}
+.theme-toggle.mobile-toggle {
+  width: 100%;
+  margin-top: 10px;
+}
+
+
+body[data-theme='light'] {
+  --bg-color: #ffffff;
+  --text-color: #111111;
+  --accent-color: #016fcf;
+  --hover-color: #fb7527;
+  --nav-bg: rgba(255, 255, 255, 0.8);
+  --hero-overlay: linear-gradient(to top, rgba(255, 255, 255, 0.7), rgba(255, 255, 255, 0.2));
+}
+
+body[data-theme='dark'] {
+  --bg-color: #000000;
+  --text-color: #ffffff;
+  --accent-color: #fb7527;
+  --hover-color: #016fcf;
+  --nav-bg: rgba(0, 0, 0, 0.8);
+  --hero-overlay: linear-gradient(to top, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.3));
+}
+
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+
+.desktop-nav a,
+.mobile-drawer a,
+.read-more {
+  color: var(--text-color);
+}
+
+.desktop-nav a:hover,
+.mobile-drawer a:hover,
+.read-more:hover {
+  color: var(--hover-color);
+}
+
+.main-header {
+  background: var(--nav-bg);
+  color: var(--text-color);
+}
+
+.hero-overlay {
+  background: var(--hero-overlay);
+}
+ */
+
+
+/* 🔵 Left Fixed Vertical Bar */
+.left-fixed-bar {
+  position: fixed;
+  top: 4rem;
+  left: 0;
+  width: 30px; 
+  height: 85vh;
+  background: linear-gradient(to bottom, #fb7527, #016fcf); 
+  border-top-right-radius: 40px;
+  border-bottom-right-radius: 40px;
+  z-index: 9999;
+  transition: all 0.3s ease;
+  box-shadow: 2px 0 8px rgba(0, 0, 0, 0.2);
+}
+
+.left-fixed-bar::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: var(--scroll-height, 0%);
+  background: linear-gradient(to bottom, #016fcf, #fb7527); ;
+  border-top-right-radius: 40px;
+  border-bottom-right-radius: 40px;
+  box-shadow: 0 0 12px rgba(251, 117, 39, 0.6), 0 0 24px rgba(1, 111, 207, 0.4);
+  animation: glowPulse 2s infinite ease-in-out;
+  transition: height 0.2s ease;
+  z-index: 1;
+}
+@keyframes glowPulse {
+  0% {
+    box-shadow: 0 0 8px rgba(251, 117, 39, 0.4), 0 0 16px rgba(1, 111, 207, 0.3);
+  }
+  50% {
+    box-shadow: 0 0 16px rgba(251, 117, 39, 0.8), 0 0 32px rgba(1, 111, 207, 0.6);
+  }
+  100% {
+    box-shadow: 0 0 8px rgba(251, 117, 39, 0.4), 0 0 16px rgba(1, 111, 207, 0.3);
+  }
+}
+
+
+
+.left-fixed-bar.hidden {
+  opacity: 0;
+  pointer-events: none;
+}
+/* Optional: Hide on mobile if needed */
+@media (max-width: 767px) {
+  .left-fixed-bar {
+    display: none;
+  }
+}
+
+
+body, html {
+  margin: 0;
+  padding: 0;
+  /* font-family: 'Festina Regular'; */
+  overflow-x: hidden;
+  
+}
+
+.main-header {
+  position: fixed;
+  font-family: "Overpass", sans-serif;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  /* padding: 15px 30px; */
+  background: transparent;
+  color: white;
+  transition: background 0.3s ease-in-out, top 0.3s ease-in-out;
+  height: 15vh;
+}
+
+.main-header.visible {
+  /* Add blur or color if needed on scroll */
+}
+
+.logo {
+  /* font-size: 50px; */
+  /* font-weight: 800; */
+  /* top: 1.6rem; */
+    font-family: "Figtree", sans-serif; 
+  color: #016fcf;
+  margin-left: 3.5rem;
+  width: 15rem;
+  height: auto;
+  margin-top: 1rem;
+
+}
+
+/* Desktop Nav */
+.desktop-nav {
+  display: flex;
+  justify-content: center;
+  position: relative;
+  top: -2.5rem;
+  /* gap: 200px; */
+  /* font-family: "Overpass", sans-serif; */
+}
+
+.desktop-nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+  
+}
+
+.desktop-nav a:hover {
+  color: #fb7527;
+}
+
+/* Industries Dropdown */
+.nav-item-with-dropdown {
+  position: relative;
+  
+}
+
+.industry-dropdown {
+  font-family: "Overpass", sans-serif;
+
+  position: absolute;
+  top: 100%;
+  left: 0;
+  /* background: #111; */
+  border: 1px solid #444;
+  border-radius: 6px;
+  min-width: 250px;
+  padding: 10px 0;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
+  display: none;
+  z-index: 9999;
+  background: #016fcf;
+
+}
+
+.nav-item-with-dropdown:hover .industry-dropdown {
+  display: block;
+
+}
+
+.industry-dropdown a {
+  display: block;
+  padding: 10px 20px;
+  color: white;
+  font-size: 0.95rem;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.industry-dropdown a:hover {
+  /* background-color: #222; */
+  color: #fb7527;
+}
+
+/* Header Right Icons */
+.search-toggle {
+  position: relative;
+}
+
+.search-icon,
+.globe-icon {
+  font-size: 1.25rem;
+  cursor: pointer;
+  color: white;
+  transition: color 0.2s ease;
+  margin-right: 3.5rem;
+}
+
+.search-icon:hover,
+.globe-icon:hover {
+  color: #fb7527;
+}
+
+.search-input {
+  position: absolute;
+  top: 110%;
+  right: 0;
+  background: #111;
+  border: 1px solid #444;
+  color: white;
+  padding: 6px 10px;
+  width: 180px;
+  border-radius: 4px;
+  z-index: 999;
+}
+
+.globe-dropdown {
+  position: absolute;
+  top: 110%;
+  right: 0;
+  background-color: #016fcf;
+  border: 1px solid #444;
+  border-radius: 6px;
+  padding: 10px;
+  z-index: 999;
+  min-width: 180px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
+}
+
+.country-option {
+  padding: 6px 12px;
+  color: white;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.country-option:hover {
+  background-color: #222;
+}
+
+
+
+/* Hamburger Icon */
+.hamburger {
+  font-family: "Overpass", sans-serif;
+
+  display: none;
+  flex-direction: column;
+  gap: 4px;
+  cursor: pointer;
+}
+
+.hamburger .bar {
+  width: 25px;
+  height: 3px;
+  background-color: white;
+  transition: 0.3s ease;
+}
+
+.hamburger .bar.open:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+.hamburger .bar.open:nth-child(2) {
+  opacity: 0;
+}
+.hamburger .bar.open:nth-child(3) {
+  transform: rotate(-45deg) translate(5px, -5px);
+}
+
+/* Mobile Drawer */
+.mobile-drawer {
+  
+  display: none;
+  flex-direction: column;
+  background: #016fcf;
+  width: 100%;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  padding: 20px;
+  /* padding-left: 3rem; */
+  z-index: 1001;
+  gap: 15px;
+}
+
+.mobile-drawer a {
+  font-family: "Overpass", sans-serif;
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding-bottom: 10px;
+}
+
+.mobile-drawer a:hover {
+  color: #fb7527;
+}
+
+.mobile-drawer.open {
+  display: flex;
+}
+
+/* Hero Section */
+.Main_hero-section {
+  height: 100vh;  
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  color: white;
+}
+
+
+.hero-overlay {
+  width: 100%;
+  height: 100%;
+  /* background: linear-gradient(to top, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.3)); */
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+   padding: 100px 10px;
+     font-family: "Overpass", sans-serif;
+}
+.hero-text h2 {
+  /* font-size: 2rem; */
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+    font-family: "Overpass", sans-serif;
+    visibility: hidden;
+}
+
+.hero-text p {
+  font-size: 1.1rem;
+  margin: 0.3rem 0;
+    font-family: "Overpass", sans-serif;
+}
+
+.read-more {
+  color: white;
+  text-decoration: underline;
+  font-size: 16px;
+ 
+}
+
+.categories {
+  display: flex;
+  gap: 20px;
+  /* padding: 0 30px 40px; */
+  flex-wrap: wrap;
+  
+  
+}
+
+.category {
+  font-weight: 500;
+  /* cursor: pointer; */
+  position: relative;
+  bottom: -1rem;
+}
+
+.category h3 {
+  z-index: 2;
+  position: relative;
+    font-family: "Overpass", sans-serif;
+}
+.category.active{
+  color: #fb7527;
+}
+.category.active::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 3px;
+  width: 100%;
+  background-color: #016fcf;
+  transform: scaleX(0);
+  transform-origin: left;
+  animation: underlineGrow 4s ease-in-out forwards;
+}
+
+.nav-item-with-dropdown {
+  position: relative;
+  font-family: "Overpass", sans-serif;
+  
+
+}
+.nav-item-with-dropdown span{
+  cursor: pointer;
+  color: white;
+}
+
+.nav-item-with-dropdown span:hover{
+  color: #fb7527;
+  transition: color 0.2s ease;
+}
+.nav-item-with-dropdown .career-dropdown {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  /* background: transparent; */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  z-index: 999;
+  min-width: 180px;
+  padding: 0.5rem 0;
+  background: #016fcf;
+   border-radius: 6px;
+
+}
+
+.nav-item-with-dropdown:hover .career-dropdown {
+  display: block;
+  
+}
+
+.career-dropdown a {
+  font-family: "Overpass", sans-serif;
+
+  display: block;
+  padding: 0.5rem 1rem;
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.career-dropdown a:hover {
+  /* background: #f1f1f1; */
+  color: #fb7527;
+}
+
+
+@keyframes underlineGrow {
+  0% {
+    transform: scaleX(0);
+  }
+  100% {
+    transform: scaleX(1);
+  }
+}
+
+.main-header {
+  /* position: sticky; */
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  /* background: transparent; */
+  /* transition: background-color 0.3s ease-in-out; */
+}
+
+/* This class will be added on scroll */
+.main-header.scrolled {
+  background-color: #000; /* Black */
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+
+
+/* RESPONSIVE STYLES */
+
+/* 📱 Mobiles (0–767px) */
+@media (max-width: 767px) {
+  .hero-section {
+    height: 100vh;
+    background-size: cover;
+    background-repeat: no-repeat;
+    /* background-position: center center; */
+    /* background-color: black;  */
+  }
+
+  .hero-text {
+    padding: 60vh 1.5rem 8rem;
+    text-align: center;
+  }
+
+  .hero-text h1 {
+    font-size: 1.75rem;
+    line-height: 1.3;
+  }
+
+  .hero-text p {
+    font-size: 0.95rem;
+  }
+
+  .read-more {
+    font-size: 0.85rem;
+  }
+
+  .categories {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 20px;
+  }
+
+  .category {
+    font-size: 1rem;
+    /* width: 100%; */
+  }
+
+  .category.active::after {
+    height: 2px;
+     background-color: #fb7527;
+  }
+  
+}
+/* 📱 Tablets (768px–1024px) */
+@media (min-width: 768px) and (max-width: 1024px) {
+  .main-header {
+    padding: 14px 30px;
+  }
+
+  .hero-text {
+    padding: 90px 40px 30px;
+  }
+
+  .hero-text h1 {
+    font-size: 2.2rem;
+    line-height: 1.3;
+  }
+
+  .hero-text p {
+    font-size: 1.1rem;
+  }
+
+  .read-more {
+    font-size: 0.95rem;
+  }
+
+  .categories {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding: 0 40px 40px;
+  }
+
+  .category {
+    font-size: 1.1rem;
+  }
+}
+
+/* 💻 Desktop hide mobile menu */
+@media (max-width: 1024px) {
+  .hamburger {
+    display: flex !important;
+  }
+
+  .desktop-nav {
+    display: none !important;
+  }
+}
+
+@media (min-width: 1025px) {
+  .hamburger {
+    display: none !important;
+  }
+
+  .desktop-nav {
+    display: flex !important;
+  }
+}
+
+/* 🖥 Large screens (1441px and up) */
+@media (min-width: 1441px) {
+  .hero-text h1 {
+    font-size: calc(2.5rem + 1.5vw);
+  }
+
+  .hero-text p {
+    font-size: calc(1rem + 0.5vw);
+  }
+
+  .read-more {
+    font-size: calc(0.9rem + 0.3vw);
+  }
+
+  .category {
+    font-size: calc(1rem + 0.4vw);
+  }
+}

@@ -1,0 +1,170 @@
+.internal-layout {
+  background-color: #000;
+  min-height: 100vh;
+  color: white;
+}
+
+/* Top bar with logo, button, hamburger */
+.internal-topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0px 30px;
+  background-color: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  border-bottom: 1px solid #eee;
+}
+
+.Internal_logo {
+  font-size: 50px;
+  font-weight: 800;
+  font-family: "Figtree", sans-serif;
+  color: #016fcf;
+}
+
+.back-home-btn {
+  background: #fb7527;
+  color: white;
+  padding: 10px 18px;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: 500;
+  transition: background 0.3s ease;
+  white-space: nowrap;
+}
+
+.back-home-btn:hover {
+  background: linear-gradient(to right, #016fcf, #fb7527);
+}
+
+.internal-topbar a {
+  text-decoration: none;
+}
+
+/* Hamburger Icon */
+.internal-hamburger {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  cursor: pointer;
+  margin-left: 1rem;
+}
+
+.internal-hamburger .bar {
+  width: 24px;
+  height: 3px;
+  background-color: #333;
+  transition: all 0.3s ease;
+}
+
+.internal-hamburger.open .bar:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+.internal-hamburger.open .bar:nth-child(2) {
+  opacity: 0;
+}
+.internal-hamburger.open .bar:nth-child(3) {
+  transform: rotate(-45deg) translate(5px, -5px);
+}
+
+/* Mobile drawer */
+.internal-mobile-drawer {
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  padding: 1rem 2rem;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  margin-bottom: 1rem;
+  
+}
+
+.internal-mobile-drawer a,
+.internal-mobile-drawer span ,.nav-item-with-dropdown{
+  font-family: "Overpass", sans-serif;
+  font-size: 1rem;
+  color: #111;
+  text-decoration: none;
+  margin-bottom: 0.75rem;
+  font-weight: 500;
+   
+}
+
+
+.internal-mobile-drawer a:hover,
+.internal-mobile-drawer span:hover {
+  color: #fb7527;
+}
+
+.industry-dropdown,
+.career-dropdown {
+  padding-left: 1rem;
+  margin-bottom: 3rem;
+  display: none;
+  flex-direction: column;
+}
+
+.industry-dropdown a,.career-dropdown a{
+color:white;
+}
+
+.nav-item-with-dropdown:hover .industry-dropdown,
+.nav-item-with-dropdown:hover .career-dropdown {
+  display: flex;
+}
+
+/* Layout for the right side (button + hamburger) */
+.internal-right-controls {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .internal-topbar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    height: auto;
+  }
+
+  .Internal_logo {
+    font-size: 36px;
+    padding: 0.5rem 0;
+  }
+
+  .back-home-btn {
+    font-size: 0.95rem;
+    align-self: flex-start;
+    margin-top: -0.5rem;
+    padding: 8px 14px;
+  }
+
+  .internal-right-controls {
+    align-self: flex-end;
+    margin-top: -2.5rem;
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .internal-topbar {
+    padding: 12px 15px;
+  }
+
+  .Internal_logo {
+    font-size: 30px;
+  }
+
+  .back-home-btn {
+    font-size: 0.9rem;
+    padding: 6px 12px;
+  }
+
+  .internal-hamburger .bar {
+    width: 20px;
+    height: 2px;
+  }
+}

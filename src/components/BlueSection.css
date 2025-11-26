@@ -1,0 +1,109 @@
+.responsive-heading {
+  font-size: 2.65rem;
+  text-align: center;
+  font-family: "Overpass", sans-serif;
+  /* padding-left: 3.5rem; */
+}
+
+
+/* CTA Button (customized as you wanted) */
+.responsive-button {
+  font-family: "Barlow", sans-serif;
+  display: inline-block;
+  background: transparent;
+  color: white;
+  font-weight: bold;
+  height: 3.5rem;
+  border: 2px solid white;
+  position: relative;
+  overflow: hidden;
+  text-decoration: none;
+  z-index: 1;
+  transition: all 0.3s ease;
+  font-size: 1rem;
+  border-radius: 6px;
+}
+
+.responsive-button::before {
+  content: "";
+  background-color: orange;
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  transform: skew(30deg);
+  background: linear-gradient(to right, #fb7527, #016fcf);
+  z-index: -1;
+  transition: transform 0.5s ease;
+
+}
+
+.responsive-button:hover::before {
+  transform: skewX(30deg) translateX(150%);
+}
+
+.responsive-button:hover {
+  background: linear-gradient(135deg, #fb7527, #016fcf);
+  color: white;
+  border-color: white;
+}
+
+@media (min-width: 769px) {
+
+  .responsive-button {
+
+    margin-bottom: 3.5rem;
+  }
+
+  .responsive-heading {
+    margin-top: 3.45rem;
+    margin-top: 1rem;
+    
+  }
+  
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+
+  .responsive-button {
+
+    font-size: 0.9rem;
+  }
+
+  .responsive-heading {
+    font-size: 1.45rem;
+    
+  }
+}
+
+@media (max-width: 480px) {
+
+
+  .responsive-button {
+    font-size: 0.85rem;
+
+  }
+
+  .responsive-heading {
+    font-size: 1.2rem;
+  }
+
+}
+
+@media (min-width: 1920px) {
+  .responsive-button {
+    font-size: 1.15rem;
+  }
+
+  .responsive-heading {
+    font-size: 3rem;
+  }
+}
+
+.char {
+  display: inline-block;
+  opacity: 0;
+  transform: translateY(30px);
+}

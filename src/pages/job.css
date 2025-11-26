@@ -1,0 +1,44 @@
+.job-container {
+    min-height: 100vh;
+    background-color: white;
+    color: black;
+}
+
+.card-container {
+    /* background-color: #0161cf; */
+    box-shadow: 0 0 10px;
+    padding: 2rem;
+    min-height: 20vh;
+}
+
+.card-container .card-title,
+.job-header {
+    color: #016fcf;
+    font-family: "Overpass", sans-serif;
+}
+
+.card-container .card-body>div,
+.job-text {
+    font-family: "Barlow", sans-serif;
+}
+
+.card-container:hover {
+    /* box-shadow: none; */
+    background-color: #ddd;
+}
+
+.card-text {
+    font-family: "Barlow", sans-serif;
+    font-size: 1.1rem;
+}
+
+.job-link {
+    text-decoration: none;
+    color: black;
+}
+
+.job-container button {
+    border: 1px solid black;
+    color: black;
+    font-family: "Barlow", sans-serif;
+}

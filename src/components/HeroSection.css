@@ -1,0 +1,637 @@
+body,
+html {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+.hero-section {
+  /* position: relative;
+  width: 100%;
+  height: 100vh; 
+  background: url("../assets/automotive/damil-gettyimages-672149941-670.jpg")
+    no-repeat center center fixed;
+  background-size: cover;
+  color: white;
+  filter: grayscale(1); */
+
+  position: relative;
+  width: 100%;
+  min-height: 200vh; /* allow scrolling */
+  background: url("../assets/automotive/Industry_Automation.jpg")
+    no-repeat center center fixed;
+  background-size: cover;
+  color: white;
+  /* filter: grayscale(1); */
+}
+
+.hero-text-wrapper {
+  font-family: "Overpass", sans-serif;
+
+  position: sticky;
+  top: 2rem;
+  /* bottom: -10vh; */
+  left: 7rem;
+  width: 100%;
+  /* padding-left: 2rem; */
+  /* padding-right: 2rem; */
+  max-width: 40rem;
+  /* margin-left: auto; */
+  margin-right: auto;
+}
+
+.hero-smooth-scroll {
+  width: 100%;
+  position: relative;
+  background: black;
+  overflow-x: hidden;
+}
+
+/* Fixed background image after carousel */
+.hero-image-container {
+  /* position: fixed; */
+  top: 100vh; /* exactly after the full-screen carousel */
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.hero-background {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Content over image */
+.hero-content-layers {
+  position: relative;
+  z-index: 2;
+  margin-top: -30vh;
+  /* padding: 0; */
+  color: white;
+}
+
+.hero-content-section {
+  /* min-height: 100vh; */
+  /* padding: 6rem 2rem; */
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-start;
+}
+
+.overlay-text {
+  display: flex;
+  align-items: flex-end;
+  
+}
+
+
+.overlay-heading {
+  /* font-size: 2.2rem; */
+  font-weight: bold;
+  line-height: 1.4;
+  position: relative;
+  top: 30rem;
+  white-space: normal;
+  word-break: normal;
+}
+
+.overlay-heading span {
+  display: inline-block;
+}
+/* Scroll Progress Bar */
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 5px;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.1);
+  z-index: 99999;
+}
+
+.scroll-progress-bar {
+  height: 100%;
+  width: 0%;
+  transition: width 0.25s ease-out;
+  background: linear-gradient(to right, #fb7527, #016fcf);
+}
+
+/* .second-hero-layer {
+  position: relative;
+  background: black;
+  color: #00aaff;
+  height: 100vh;
+  padding: 6rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 3;
+  transform: translateY(100px);
+  opacity: 0;
+  visibility: hidden;
+} */
+.second-hero-layer {
+  position: relative;
+  background: black;
+  color: #00aaff;
+  height: auto;
+  min-height: 100vh;
+  padding: 4rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 3;
+  transform: translateY(100px);
+  opacity: 0;
+  visibility: hidden;
+  overflow: hidden;
+}
+
+/* .second-layer-content {
+  width: 100%;
+  max-width: 1200px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  position: relative;
+} */
+
+.second-layer-content {
+  width: 100%;
+  max-width: 1100px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+
+/* .text-block {
+   flex: 1 1 60%;
+  padding: 1rem 2rem;
+  font-size: 1.3rem;
+  line-height: 1.7;
+  color: #00aaff;
+  z-index: 3;           
+  position: relative;
+} */
+
+.text-block {
+   font-weight: bold;
+  flex: 1 1 50%;
+  font-size: 2.4rem;
+  line-height: 1.7;
+  text-align: center;
+  color: #00aaff;
+  z-index: 3;
+  position: relative;
+  /* font-family: 'Times New Roman', Times, serif; */
+  font-family: "Overpass", sans-serif;
+
+}
+
+/* .image-block {
+  flex: 1 1 40%;
+  position: relative;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+  padding: 2rem;
+} */
+
+.image-block {
+  flex: 1 1 45%;
+  position: relative;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+  padding: 0;
+  z-index: 2;
+}
+
+.main-img {
+  max-width: 350px;
+  width: 100%;
+  height: auto;
+  position: relative;
+  z-index: 3;
+}
+
+.icon-arrow-wrapper {
+  position: absolute;
+  bottom: -20px;
+  right: -40px;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+}
+
+.arrow-icon {
+  font-size: 12rem;
+  color: #fb7527;
+}
+
+.arrow-icon.second {
+  margin-left: -1rem;
+}
+
+/* .second-layer-content h2 {
+  font-size: 2.2rem;
+  margin-bottom: 1rem;
+}
+.second-layer-content p {
+  font-size: 1.2rem;
+  line-height: 1.6;
+} */
+
+/* Responsive text */
+@media (max-width: 768px) {
+  .overlay-heading {
+    font-size: 1.5rem;
+    margin: 0 1rem 2rem;
+  }
+
+  .hero-content-section {
+    align-items: flex-end;
+    padding: 2rem 1rem;
+  }
+}
+
+@media (min-width: 1400px) {
+  .overlay-heading {
+    font-size: 3.5rem;
+  }
+
+  .text-block {
+    font-size: 3rem;
+  }
+
+  .main-img {
+    max-width: 450px;
+  }
+
+  .arrow-icon {
+    font-size: 14rem;
+  }
+}
+
+/* Desktop (default is good) */
+@media (min-width: 992px) and (max-width: 1399px) {
+  .hero-text-wrapper {
+    left: 6rem;
+  }
+
+  .text-block {
+    font-size: 1.9rem;
+  }
+}
+
+/* Tablets */
+@media (max-width: 991px) {
+  .hero-text-wrapper {
+    left: 3rem;
+    top: 2rem;
+  }
+
+  .overlay-heading {
+    font-size: 2rem;
+    top: 20rem;
+    padding-right: 1rem;
+  }
+
+  .second-layer-content {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .text-block {
+    font-size: 1.6rem;
+    line-height: 1.6;
+    padding: 1rem 0;
+  }
+
+  .main-img {
+    max-width: 300px;
+  }
+
+  .icon-arrow-wrapper {
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    justify-content: center;
+  }
+
+  .arrow-icon {
+    font-size: 8rem;
+  }
+}
+
+/* Mobile Devices */
+@media (max-width: 576px) {
+  .hero-text-wrapper {
+    left: 1.5rem;
+    max-width: 90%;
+  }
+
+  .overlay-heading {
+    font-size: 1.5rem;
+    top: 15rem;
+  }
+
+  .text-block {
+    font-size: 1.3rem;
+    padding: 0 1rem;
+  }
+
+  .main-img {
+    max-width: 250px;
+  }
+
+  .arrow-icon {
+    font-size: 6rem;
+  }
+
+  .arrow-icon.second {
+    margin-left: -0.5rem;
+  }
+
+  .icon-arrow-wrapper {
+    bottom: -5px;
+    justify-content: center;
+    transform: translateX(-50%);
+    left: 50%;
+  }
+}
+
+/* body, html {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+.hero-smooth-scroll {
+  width: 100%;
+}
+
+.hero-section_main {
+  min-height: 100vh;
+  background: #FB7527;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem 2rem;
+  box-sizing: border-box;
+}
+
+.hero-inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  width: 100%;
+  gap: 2rem;
+}
+
+.hero-img {
+   width: 100%;
+  height: auto;
+  max-height: 100vh;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: all 0.5s ease;
+}
+.hero-img-wrapper {
+  flex: 1 1 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.text-content {
+  flex: 1;
+  max-width: 500px;
+  min-width: 260px;
+  opacity: 0;
+  transform: translateX(100px);
+  color: black;
+  transition: all 0.5s ease;
+}
+
+.text-h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  line-height: 1.2;
+}
+
+.text-h2 {
+  font-size: 1.3rem;
+  margin-bottom: 2rem;
+  line-height: 1.4;
+}
+
+.hero-cta {
+  display: inline-block;
+  padding: 14px 30px;
+  background: transparent;
+  color: black;
+  font-weight: 600;
+  border: 2px solid black;
+  border-radius: 6px;
+  position: relative;
+  overflow: hidden;
+  text-decoration: none;
+  z-index: 1;
+  transition: all 0.4s ease;
+}
+
+.hero-cta::before {
+  content: '';
+  background-color: #016FCF;
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  transform: skewX(30deg);
+  z-index: -1;
+  transition: transform 0.5s ease;
+}
+
+.hero-cta:hover::before {
+  transform: skewX(30deg) translateX(150%);
+}
+
+.hero-cta:hover {
+  background: #FB7527;
+  color: white;
+  transform: scale(1.05);
+}
+
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 5px;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.05);
+  z-index: 9999;
+}
+
+.scroll-progress-bar {
+  height: 100%;
+  width: 0%;
+  background-color: #016FCF;
+  transition: width 0.2s ease-out;
+} */
+
+/* Responsive */
+/* ✅ Tablet and below (≤1024px) */
+/* === 📱 Mobile (≤480px) === */
+/* @media (max-width: 480px) {
+  .hero-inner {
+    flex-direction: column;
+    padding: 1.5rem 1rem;
+  }
+
+  .hero-img {
+    max-height: 50vh;
+    border-radius: 8px;
+  }
+
+  .text-content {
+    text-align: center;
+    transform: none !important;
+    opacity: 1 !important;
+    padding: 0 0.5rem;
+  }
+
+  .text-h1 {
+    font-size: 1.5rem;
+  }
+
+  .text-h2 {
+    font-size: 1rem;
+  }
+
+  .hero-cta {
+    font-size: 0.85rem;
+    padding: 10px 18px;
+  }
+
+  .scroll-progress {
+    height: 4px;
+  }
+} */
+
+/* === 📲 Tablet (481px–1024px) === */
+/* @media (min-width: 481px) and (max-width: 1024px) {
+  .hero-inner {
+    flex-direction: column;
+    gap: 2rem;
+    padding: 2rem 1rem;
+  }
+
+  .hero-img {
+    max-height: 60vh;
+    width: 100%;
+  }
+
+  .text-content {
+    text-align: center;
+    max-width: 100%;
+    transform: none !important;
+    opacity: 1 !important;
+  }
+
+  .text-h1 {
+    font-size: 2rem;
+  }
+
+  .text-h2 {
+    font-size: 1.2rem;
+  }
+
+  .hero-cta {
+    font-size: 1rem;
+    padding: 12px 20px;
+  }
+} */
+
+/* === 💻 Laptop/Desktop (1025px–1439px) === */
+/* @media (min-width: 1025px) and (max-width: 1439px) {
+  .text-h1 {
+    font-size: 2.4rem;
+  }
+
+  .text-h2 {
+    font-size: 1.3rem;
+  }
+
+  .hero-cta {
+    font-size: 1.05rem;
+    padding: 14px 26px;
+  }
+
+  .hero-img {
+    max-height: 80vh;
+  }
+} */
+
+/* === 🖥️ Large screens / TV / Projector (≥1440px) === */
+/* @media (min-width: 1440px) {
+  .hero-inner {
+    max-width: 1400px;
+    padding: 4rem;
+  }
+
+  .text-h1 {
+    font-size: 3rem;
+  }
+
+  .text-h2 {
+    font-size: 1.5rem;
+  }
+
+  .hero-cta {
+    font-size: 1.2rem;
+    padding: 16px 32px;
+  }
+
+  .hero-img {
+    max-height: 90vh;
+  }
+} */
+
+/* === 🌀 Ultra-wide / Curved (≥1920px) === */
+/* @media (min-width: 1920px) {
+  .hero-inner {
+    max-width: 1600px;
+    padding: 5rem;
+  }
+
+  .text-h1 {
+    font-size: 3.4rem;
+  }
+
+  .text-h2 {
+    font-size: 1.7rem;
+  }
+
+  .hero-cta {
+    font-size: 1.25rem;
+    padding: 18px 36px;
+  }
+
+  .hero-img {
+    max-height: 95vh;
+  }
+} */

@@ -1,0 +1,81 @@
+#blog-section{
+    /* background: black; */
+  font-family: "Overpass", sans-serif;
+    padding-bottom: 6rem;
+    background: #111; 
+    /* height: 35vh; */
+}
+
+
+.newscontainer {
+
+    min-width: 50vw;
+    max-width: 65vw;
+    font-size: 1.3rem;
+    font-weight: 500;
+    letter-spacing: -0.03em;
+   
+
+}
+
+.title_Blog{
+      text-align: center;
+  margin-bottom: 3rem;
+  /* margin-top: 3rem; */
+    font-family: "Overpass", sans-serif;
+    position: relative;
+    top: 1.5rem;
+    
+}
+.title_Blog h3{
+   
+    color: #ffffff;
+  font-size: 2.5rem;
+  font-weight: bold;
+}
+.title_Blog p{
+  
+     color: #ccc;
+  font-size: 1.1rem;
+  margin-top: 10px;
+}
+.title_Blog:hover{
+    color: #fb7527;
+    transition: 0.3s;
+}
+
+
+/* Tablets and medium devices */
+@media (max-width: 1024px) and (min-width: 768px) {
+    .newscontainer {
+        min-width: 65vw;
+        /* font-size: 2.5rem; */
+
+    }
+}
+
+/* Mobiles and small devices */
+@media (max-width: 767px) {
+    .newscontainer {
+        min-width: 90vw;
+        /* font-size: 2rem; */
+    }
+}
+
+/* @media (min-width: 1441px) {
+    .newscontainer {
+        font-size: 2.7rem;
+    }
+} */
+
+@media (min-width: 1920px) {
+    .newscontainer {
+        font-size: 2rem;
+        min-width: 30vw;
+    }
+}
+#news{
+    color: #fff;
+    text-decoration: none;
+
+}

@@ -1,0 +1,259 @@
+:root {
+  --blue: #016fcf;
+  --orange: #fb7527;
+  --white: #ffffff;
+  --gray-light: #f4f6f8;
+  --gray-dark: #222;
+  --text: #333;
+}
+
+.iot-container {
+  display: flex;
+  min-height: 100vh;
+  background: var(--gray-light);
+  
+  background: white;
+}
+
+/* ✅ NEW Sidebar for Section Navigation */
+.iot-tab-sidebar {
+  position: fixed;        
+   /* top: 100px;              */
+  /* left: 0; */
+  height: calc(100vh - 100px); 
+  width: 220px;
+  background: white;
+  padding: 2rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.05);
+  z-index: 10;
+  overflow-y: auto;
+    font-family: "Overpass", sans-serif;
+}
+
+
+.iot-tab-sidebar button {
+  background: none;
+  border: none;
+  text-align: left;
+  padding-left: 0.5rem;
+  font-weight: 600;
+  font-size: 1rem;
+  color: #222;
+  border-left: 4px solid transparent;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.iot-tab-sidebar button:hover,
+.iot-tab-sidebar button.active {
+  color: var(--orange);
+  border-left: 4px solid var(--orange);
+}
+
+/* ✅ Main Content Area */
+.iot-content {
+   flex: 1;
+  padding: 3rem 4rem;
+  background: var(--white);
+  margin-left: 220px;   
+}
+
+/* ✅ Hero Section */
+.iot-hero {
+  background: var(--blue);
+  color: var(--white);
+  padding: 3rem 2rem;
+  border-radius: 8px;
+  margin-bottom: 3rem;
+}
+
+.iot-hero h1 {
+    font-family: "Overpass", sans-serif;
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.iot-hero p {
+  font-family: "Barlow", sans-serif;
+  font-size: 1.2rem;
+  opacity: 0.9;
+  max-width: 700px;
+}
+
+/* ✅ Card Grid */
+.iot-cards {
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+.iot-card {
+  background: #f9f9f9;
+  color: #111;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+  transition: all 0.3s ease;
+  flex: 1 1 240px;
+}
+
+.iot-card:hover {
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.iot-card h3 {
+    font-family: "Overpass", sans-serif;
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #016fcf;
+  margin-bottom: 1rem;
+}
+
+.iot-card h3:hover {
+  color: #fb7527;
+}
+
+.iot-card p {
+  font-family: "Barlow", sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #333;
+}
+
+/* ✅ Dashboard Image Section */
+.iot-dashboard {
+  margin-top: 4rem;
+  text-align: center;
+}
+
+.iot-dashboard h2 {
+    font-family: "Overpass", sans-serif;
+  color: var(--blue);
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.iot-dashboard img {
+  width: 100%;
+  max-width: 900px;
+  border-radius: 10px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* ✅ New Section Styles */
+.iot-section {
+   padding: 4rem 0 2rem;
+  scroll-margin-top: 120px;
+}
+
+.iot-section h2 {
+    font-family: "Overpass", sans-serif;
+  color: var(--blue);
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.iot-section p {
+  font-size: 1.1rem;
+  color: #333;
+  line-height: 1.7;
+}
+
+/* ✅ Responsive Design */
+/* ✅ Enhanced Mobile/Tablet Adjustments */
+/* ✅ Enhanced Mobile/Tablet Adjustments */
+@media (max-width: 768px) {
+  .iot-container {
+    flex-direction: column;
+  }
+
+  .iot-tab-sidebar {
+    position: fixed; 
+    /* display: none;          FIXED: Remove sidebar sticking */
+    width: 50%;
+    height: 15rem;
+    flex-direction: column;
+    overflow-x: auto;
+    border: none;                 /* FIXED: Remove vertical border */
+    padding: 1rem;
+    gap: 1rem;
+    white-space: nowrap;
+    scrollbar-width: none;        /* Firefox */
+    box-shadow: none;             /* Optional: cleaner mobile look */
+  }
+
+  .iot-tab-sidebar::before {
+    display: none !important;     /* If any pseudo-element is present */
+  }
+
+  .iot-tab-sidebar::-webkit-scrollbar {
+    display: none;                /* Chrome, Safari */
+  }
+
+  .iot-tab-sidebar button {
+    border-left: none !important;  /* FIXED: Remove orange side bar */
+    border-bottom: 3px solid transparent;
+    white-space: nowrap;
+    font-size: 0.95rem;
+    background: transparent;
+    padding: 0.6rem 1rem;
+  }
+
+  .iot-tab-sidebar button.active,
+  .iot-tab-sidebar button:hover {
+    border-bottom: 3px solid var(--orange);
+    color: var(--orange);
+  }
+
+  .iot-content {
+    margin-left: 0;               /* FIXED: Remove left spacing */
+    padding: 2rem 1rem;
+  }
+
+  .iot-hero h1 {
+    font-size: 1.8rem;
+  }
+
+  .iot-hero p {
+    font-size: 1rem;
+  }
+
+  .iot-card h3 {
+    font-size: 1.2rem;
+  }
+
+  .iot-card p {
+    font-size: 0.95rem;
+  }
+
+  .iot-section h2 {
+    font-size: 1.6rem;
+  }
+
+  .iot-section p {
+    font-size: 1rem;
+  }
+
+  .iot-dashboard h2 {
+    font-size: 1.5rem;
+  }
+}
+
+/* ✅ Additional Micro Breakpoint: For Very Small Devices (phones < 480px) */
+@media (max-width: 480px) {
+  .iot-hero {
+    padding: 2rem 1.2rem;
+  }
+
+  .iot-card {
+    padding: 1.5rem;
+  }
+
+  .iot-dashboard img {
+    width: 100%;
+    height: auto;
+  }
+}

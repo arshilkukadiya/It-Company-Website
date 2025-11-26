@@ -1,0 +1,54 @@
+/* .insight-pic {
+    height: 8rem;
+    overflow: hidden;
+} */
+
+/* .insight-banner {
+    height: 30vw;
+    overflow: hidden;
+} */
+
+/* Main white background already set via: <div className='container-fluid bg-white'> */
+
+.insight-container {
+  background-color: #f9f9f9; /* soft off-white card */
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 2rem;
+  color: #222222;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+.insight-container:hover {
+  box-shadow: 0 8px 24px rgba(1, 111, 207, 0.15);
+  border-color: #dcdcdc;
+}
+
+/* Text inside the blog content */
+.insight-content p {
+  font-family: "Barlow", sans-serif;
+  font-size: 1.05rem;
+  color: #444444;
+  line-height: 1.7;
+}
+
+.insight-content .blogsection-title {
+  font-family: "Overpass", sans-serif;
+  color: #016fcf; /* theme blue */
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.insight-content .blogsection-title:hover {
+  color: #fb7527; /* orange on hover */
+}
+
+/* Banner image style (optional enhancement) */
+.insight-banner img {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+

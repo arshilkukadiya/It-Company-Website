@@ -1,0 +1,150 @@
+/* src/pages/InsightsPage.css */
+
+.insight-page-container {
+  display: flex;
+  background: white;
+  min-height: 100vh;
+  font-family: "Inter", sans-serif;
+}
+
+.insight-fixed-sidebar {
+    font-family: "Overpass", sans-serif;
+  width: 250px;
+  background: #ffffff;
+  padding: 2rem 1.5rem;
+  /* box-shadow: 2px 0 10px rgba(0, 0, 0, 0.05); */
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  position: fixed;          /* ✅ Make it fixed */
+  top: 5rem;
+  left: 0;
+  height: 100vh;
+  overflow-y: auto;
+  z-index: 100;
+}
+
+.insight-tab {
+  background: none;
+  border: none;
+  font-weight: 600;
+  font-size: 1rem;
+  color: #333;
+  text-align: left;
+  padding-left: 0.75rem;
+  border-left: 4px solid transparent;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.insight-tab:hover,
+.insight-tab.active {
+  color: #fb7527;
+  border-left: 4px solid #fb7527;
+}
+
+.insight-main-content {
+  margin-left: 250px;        /* ✅ Reserve space for fixed sidebar */
+  padding: 3rem 4rem;
+  background: #fff;
+}
+
+.insight-hero-box {
+  background: #016fcf;
+  color: #fff;
+  padding: 2rem;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+}
+.insight-hero-box p{
+  font-family: "Barlow", sans-serif;
+}
+
+.insight-hero-box h1 {
+    font-family: "Overpass", sans-serif;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.insight-card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.insight-card {
+    background: #f9f9f9;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+  transition: all 0.3s ease;
+}
+.insight-card p {
+  font-family: "Barlow", sans-serif;
+  color: #000;               /* ✅ Black text inside cards */
+  font-size: 1rem;
+  line-height: 1.6;
+}
+.insight-card-title {
+    font-family: "Overpass", sans-serif;
+  color: #016fcf;
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.insight-card:hover .insight-card-title {
+  color: #fb7527;
+}
+
+.insight-image-section {
+  text-align: center;
+  margin-top: 2rem;
+}
+
+.insight-image-section h2 {
+    font-family: "Overpass", sans-serif;
+  font-size: 1.6rem;
+  color: #016fcf;
+  margin-bottom: 1rem;
+}
+
+.insight-image-section img {
+  width: 100%;
+  max-width: 900px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .insight-page-container {
+    flex-direction: column;
+  }
+
+  .insight-fixed-sidebar {
+    width: 100%;
+    height: auto;
+    flex-direction: row;
+    overflow-x: auto;
+    border-bottom: 1px solid #ccc;
+    padding: 1rem;
+    gap: 1rem;
+  }
+
+  .insight-tab {
+    border-left: none;
+    border-bottom: 3px solid transparent;
+    white-space: nowrap;
+  }
+
+  .insight-tab.active,
+  .insight-tab:hover {
+    border-bottom: 3px solid #fb7527;
+  }
+
+  .insight-main-content {
+    padding: 2rem 1rem;
+  }
+}

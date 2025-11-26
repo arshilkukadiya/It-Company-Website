@@ -1,0 +1,63 @@
+.rocket-button {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  font-size: 2.2rem;
+  color: orange;
+  cursor: pointer;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  z-index: 9999;
+}
+
+.rocket-button.visible {
+  opacity: 1;
+}
+
+.rocket-button.launch {
+  animation: rocketLift 1.2s forwards ease-in;
+}
+
+.rocket-icon {
+  transform: rotate(-45deg);
+}
+
+/* Launch animation - straight upward */
+@keyframes rocketLift {
+  0% {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: translateY(-50vh) scale(1.2);
+  }
+  100% {
+    transform: translateY(-120vh) scale(0.6);
+    opacity: 0;
+  }
+}
+
+/* Responsive styles */
+@media (max-width: 1024px) {
+  .rocket-button {
+    bottom: 24px;
+    right: 24px;
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .rocket-button {
+    bottom: 20px;
+    right: 20px;
+    font-size: 1.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .rocket-button {
+    bottom: 16px;
+    right: 16px;
+    font-size: 1.6rem;
+  }
+}

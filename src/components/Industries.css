@@ -1,0 +1,83 @@
+.industries-section {  
+  background-color: black;
+  padding: 80px 20px;
+  /* border-radius: 40px 40px 0 0; */
+}
+
+.industries-header {
+  text-align: center;
+  margin-bottom: 60px;
+    font-family: "Overpass", sans-serif;
+}
+
+.industries-header h2 {
+  color: #ffffff;
+  font-size: 2.5rem;
+  font-weight: bold;
+}
+
+.industries-header p {
+  color: #ccc;
+  font-size: 1.1rem;
+  margin-top: 10px;
+}
+
+/* Grid Layout */
+.industries-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Card Style */
+.industry-card {
+  background: #111; /* dark card background */
+  border-radius: 12px;
+  padding: 30px 25px;
+  text-align: left;
+  box-shadow: 0 6px 20px rgba(255, 255, 255, 0.05);
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+  text-decoration: none;
+  color: white;
+}
+
+.industry-card:hover {
+  transform: translateY(-5px);
+  border-color: #fb7527;
+  box-shadow: 0 8px 25px rgba(255, 255, 255, 0.1);
+}
+
+.industry-card-title {
+  font-family: "Overpass", sans-serif;
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #4a90e2;
+  margin-bottom: 10px;
+  transition: color 0.3s ease;
+}
+
+.industry-card:hover .industry-card-title {
+  color: #fb7527;
+}
+
+.industry-card-brief {
+  font-family: "Barlow", sans-serif;
+  font-size: 1rem;
+  color: #eee;
+  line-height: 1.6;
+  margin-top: 0.9rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .industries-header h2 {
+    font-size: 2rem;
+  }
+
+  .industry-card {
+    padding: 25px 20px;
+  }
+}
